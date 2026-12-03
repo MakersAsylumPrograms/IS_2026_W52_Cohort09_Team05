@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1578" height="880" viewBox="-538.0 -200.0 1578.0 880.0"><defs><marker id="arr" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#000"/></marker><marker id="arrs" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M10,0 L0,5 L10,10 z" fill="#000"/></marker></defs><rect x="-538.0" y="-200.0" width="1578.0" height="880.0" fill="#ffffff"/>
+<ellipse cx="-448.0" cy="362.0" rx="62.0" ry="62.0" fill="#0050ef" stroke="#001DBC" stroke-width="1"/>
+<rect x="-340.0" y="334.0" width="120.0" height="60.0" rx="9.0" fill="#1ba1e2" stroke="#006EAF" stroke-width="1"/>
+<rect x="-80.0" y="235.0" width="130.0" height="60.0" rx="9.0" fill="#1ba1e2" stroke="#006EAF" stroke-width="1"/>
+<rect x="-80.0" y="324.0" width="130.0" height="60.0" rx="9.0" fill="#1ba1e2" stroke="#006EAF" stroke-width="1"/>
+<rect x="-80.0" y="414.0" width="130.0" height="60.0" rx="9.0" fill="#1ba1e2" stroke="#006EAF" stroke-width="1"/>
+<path d="M75.0,245.0 Q55.0,245.0 65.0,305.0 Q55.0,365.0 75.0,365.0" fill="none" stroke="#000000" stroke-width="1"/>
+<rect x="170.0" y="259.0" width="160.0" height="75.0" rx="11.2" fill="#1ba1e2" stroke="#006EAF" stroke-width="1"/>
+<polygon points="440.0,250.0 490.0,297.0 440.0,344.0 390.0,297.0" fill="#b1ddf0" stroke="#10739e" stroke-width="1"/>
+<rect x="525.0" y="80.0" width="120.0" height="60.0" rx="9.0" fill="#6D8764" stroke="#3A5431" stroke-width="1"/>
+<rect x="525.0" y="175.0" width="120.0" height="60.0" rx="9.0" fill="#E3C800" stroke="#B09500" stroke-width="1"/>
+<rect x="525.0" y="266.5" width="120.0" height="60.0" rx="9.0" fill="#fa6800" stroke="#C73500" stroke-width="1"/>
+<rect x="525.0" y="450.0" width="120.0" height="60.0" rx="9.0" fill="#FFCCCC" stroke="#36393d" stroke-width="1"/>
+<rect x="525.0" y="358.0" width="120.0" height="60.0" rx="9.0" fill="#F8CECC" stroke="#b85450" stroke-width="1"/>
+<rect x="525.0" y="-30.0" width="120.0" height="60.0" rx="9.0" fill="#1ba1e2" stroke="#006EAF" stroke-width="1"/>
+<path d="M720.0,0.0 Q700.0,0.0 710.0,245.0 Q700.0,490.0 720.0,490.0" fill="none" stroke="#000000" stroke-width="1"/>
+<rect x="830.0" y="210.0" width="140.0" height="85.0" rx="12.8" fill="#0050ef" stroke="#001DBC" stroke-width="1"/>
+<rect x="170.0" y="-180.0" width="140.0" height="85.0" rx="12.8" fill="#0050ef" stroke="#001DBC" stroke-width="1"/>
+<path d="M-378.0,364.0 L-340.0,364.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M-211.4,359.7 L-77.2,295.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M-200.0,360.0 L-80.0,360.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M-220.0,380.0 L-80.0,440.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M55.0,305.0 L170.0,305.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M332.7,301.3 L390.0,299.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M440.0,250.0 L440.0,0.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M440.0,110.0 L525.0,110.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M440.0,210.0 L520.0,210.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M490.0,297.0 L520.0,297.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M440.0,484.0 L440.0,344.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M440.0,480.0 L525.0,480.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M445.0,390.0 L525.0,390.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M440.0,0.0 L525.0,0.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M700.0,245.0 L810.0,245.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M-20.0,480.0 L-20.0,660.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M-20.0,660.0 L910.0,660.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M910.0,660.0 L910.0,310.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M975.0,259.0 L1020.0,-150.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M1020.0,-140.0 L320.0,-140.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M165.0,-138.5 L-280.0,310.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<text x="-448.0" y="331.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Power ON</text>
+<text x="-448.0" y="346.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">(microcontroller</text>
+<text x="-448.0" y="360.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">boots up</text>
+<text x="-448.0" y="374.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Sensors warm</text>
+<text x="-448.0" y="389.2" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">up, LED turns</text>
+<text x="-448.0" y="403.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">on)</text>
+<text x="-280.0" y="360.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Microcontroller</text>
+<text x="-280.0" y="374.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">reads the sensors</text>
+<text x="-15.0" y="261.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Measures Particulate</text>
+<text x="-15.0" y="275.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">matter</text>
+<text x="-15.0" y="350.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Measures Hazardous</text>
+<text x="-15.0" y="364.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">(indoor) gasses</text>
+<text x="-15.0" y="440.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Measures Humidity</text>
+<text x="-15.0" y="454.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">and Temperature</text>
+<text x="250.0" y="285.7" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Use of two sensor</text>
+<text x="250.0" y="300.1" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">values to compute</text>
+<text x="250.0" y="314.5" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">AQI</text>
+<text x="440.0" y="292.9" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">AQI</text>
+<text x="440.0" y="307.3" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Band?</text>
+<text x="585.0" y="99.2" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">RGB LED Green</text>
+<text x="585.0" y="113.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle"></text>
+<text x="585.0" y="128.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">LCD value: 51 to 100</text>
+<text x="585.0" y="185.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">RGB LED Yellow</text>
+<text x="585.0" y="199.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle"></text>
+<text x="585.0" y="213.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">LCD value: 101 to</text>
+<text x="585.0" y="228.2" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">200</text>
+<text x="585.0" y="279.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">RGB LED Orange</text>
+<text x="585.0" y="293.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle"></text>
+<text x="585.0" y="307.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">LCD value: 201 to</text>
+<text x="585.0" y="322.2" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">300</text>
+<text x="585.0" y="-18.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">RGB LED Blue</text>
+<text x="585.0" y="-3.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle"></text>
+<text x="585.0" y="10.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">LCD value: 0 to</text>
+<text x="585.0" y="25.2" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">50</text>
+<text x="585.0" y="366.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">RGB LED Red</text>
+<text x="585.0" y="380.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle"></text>
+<text x="585.0" y="394.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">LCD value: 301 to</text>
+<text x="585.0" y="409.2" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">400</text>
+<text x="585.0" y="462.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">RGB LED Maroon</text>
+<text x="585.0" y="476.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle"></text>
+<text x="585.0" y="490.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">LCD value: 401 to</text>
+<text x="585.0" y="505.2" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">500</text>
+<text x="900.0" y="251.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Values will be</text>
+<text x="900.0" y="265.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">displayed on the LCD</text>
+<text x="240.0" y="-141.1" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Runs Loop every 15</text>
+<text x="240.0" y="-126.7" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">sec</text>
+</svg>

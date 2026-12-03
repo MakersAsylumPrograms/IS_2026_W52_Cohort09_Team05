@@ -1,8 +1,15 @@
 # MAKER'S ASYLUM INNOVATION SCHOOL
-## YY COHORT
-## NAME OF PROJECT
+## Maker's Asylum Innovation School 2026 Week 52 Cohort 09 Team 05
+## Project Aries
 
-Describe the project.
+### Problem Statement
+
+Due to rapid development, a major disadvantage of urban life is the air quality. Many people are unaware of the harmful gases and toxic particles they inhale. With this project, people will be more aware of the air around them and what precautions to take.
+
+### Project Description (How It Works)
+
+The device is a smart hub that displays various parameters including AQI, temperature and humidity. The parameters are displayed on an LCD, and an ESP32 is used with various sensors to measure the concentration of gases. Ambient light on the device acts as a visual communication element for the air quality band.
+
 Describe what are the contents of each folder - CODE, CAD, Electronics etc
 
 
@@ -25,8 +32,9 @@ MIT open source [license](http://opensource.org/licenses/MIT).
 
 ## 📬 Contact/Team
 
-> _List team members and contact emails or GitHub profiles._
-[@anool](https://github.com/Anool)
-> 
->
-> ---
+* [Maker's Asylum](https://github.com/MakersAsylumIndia)
+* [Anool](https://github.com/Anool)
+* Arnav Agrawal
+* Kavish Goenka
+* Purav Desai
+* Vivan Khare
