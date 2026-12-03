@@ -1,5 +1,5 @@
 # MAKER'S ASYLUM INNOVATION SCHOOL
-## Maker's Asylum Innovation School 2026 Week 52 Cohort 09 Team 05
+## 2026 Week 52 Cohort 09 Team 05
 ## Project Aries
 
 ### Problem Statement
@@ -10,7 +10,6 @@ Due to rapid development, a major disadvantage of urban life is the air quality.
 
 The device is a smart hub that displays various parameters including AQI, temperature and humidity. The parameters are displayed on an LCD, and an ESP32 is used with various sensors to measure the concentration of gases. Ambient light on the device acts as a visual communication element for the air quality band.
 
-Describe what are the contents of each folder - CODE, CAD, Electronics etc
 
 
 ## License
