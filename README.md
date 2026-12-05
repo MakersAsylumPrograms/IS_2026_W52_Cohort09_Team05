@@ -36,4 +36,4 @@ MIT open source [license](http://opensource.org/licenses/MIT).
 * Arnav Agrawal
 * Kavish Goenka
 * Purav Desai
-* Vivan Khare
+* [Vivan Khare](https://github.com/kharevivan)
