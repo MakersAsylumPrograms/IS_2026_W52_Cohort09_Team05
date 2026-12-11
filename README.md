@@ -34,6 +34,5 @@ MIT open source [license](http://opensource.org/licenses/MIT).
 * [Maker's Asylum](https://github.com/MakersAsylumIndia)
 * [Anool](https://github.com/Anool)
 * Arnav Agrawal
-* Kavish Goenka
 * [Purav Desai](https://github.com/PuravDesai1)
 * [Vivan Khare](https://github.com/kharevivan)
